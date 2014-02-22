@@ -23,32 +23,18 @@ The flag field contains the following bits:
 
 | Bit   | Meaning     |
 |:-----:|-------------|
-| 7     | register    |
-| 6     | dereference |
-| 5     | high short  |
-| 4     | low short   |
-| 3     | high byte   |
-| 2     | low byte    |
+| 3     | register    |
+| 2     | dereference |
 | 1 & 0 | size<br>**11**: word<br>**01**: short<br>**00**: byte |
 
 Note that the size field can be interpreted as `size_in_bytes - 1`.
 
+The size of an operation is determined by the smallest of the operands; for instance, in the instruction `MOV [0x12345678], byte 0xAB` the two operands have the sizes WORD and BYTE, respectively. This means that the "operation size" is BYTE, resulting in only one byte being moved.
+
 
 ## Registers
 
-The VM has 4 word-sized (32 bit) registers: **A**, **B**, **C** and **D**. Individual bytes of the registers can be accessed using the format below.
-
-(X = A, B, C or D)
-
-```
--------------------------------------
-|                 X                 |
-|-----------------------------------|
-|       XH        |       XL        |
-|-----------------------------------|
-|  XHH   |  XHL   |  XLH   |  XLL   |
--------------------------------------
-```
+The VM has 4 word-sized (32 bit) registers: **A**, **B**, **C** and **D**.
 
 
 ## Memory
