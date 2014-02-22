@@ -29,7 +29,10 @@ The flag field contains the following bits:
 | 4     | low short   |
 | 3     | high byte   |
 | 2     | low byte    |
-| 1 & 0 | source size<br>**00**: word<br>**01**: short<br>**10**: byte |
+| 1 & 0 | size<br>**11**: word<br>**01**: short<br>**00**: byte |
+
+Note that the size field can be interpreted as `size_in_bytes - 1`.
+
 
 ## Registers
 
