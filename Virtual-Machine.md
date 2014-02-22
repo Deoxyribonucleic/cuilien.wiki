@@ -17,7 +17,7 @@ Each instruction has the following components, whether it uses it or not:
 
 `[16 bit operation] [8 bit operand#1 flags] [8 bit operand#2 flags] [32 bit operand#1] [32 bit operand#2]`
 
-Thus, every instruction has a size of 64 bits (8 bytes).
+Thus, every instruction has a size of 96 bits (12 bytes).
 
 The flag field contains the following bits:
 
