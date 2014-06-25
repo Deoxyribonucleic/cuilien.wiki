@@ -71,14 +71,16 @@ The memory is layed out as little endian.
   000D  | **DIV**  | Subtracts operand#2 from operand#1, storing the result in operand#1 and the remainder in register A
   0010  | **SHOW** | Prints the value for debugging
   0020  | **CMP**  | Compares two values and sets flags accordingly
-  0021  | **TEST** | Tests a value and sets flags accordingly
-  0022  | **JZ**   | Jumps to address if zero flag is set
-  0023  | **JNZ**  | Jumps to address if zero flag is not set
-  0024  | **JEQ**  | Jumps to address if equality flag is set
-  0025  | **JNEQ** | Jumps to address if equality flag is not set
-  0026  | **JGT**  | Jumps to address if greater-than flag is set
-  0027  | **JNGT** | Jumps to address if greater-than flag is not set
-  0028  | **JLT**  | Jumps to address if less-than flag is set
-  0029  | **JNLT** | Jumps to address if less-than flag is not set
-  002A  | **JER**  | Jumps to address if error flag is set
-  002B  | **JNER** | Jumps to address if error flag is not set
+  0021  | **SCMP** | Compares two values and sets flags accordingly (signed)
+  0022  | **TEST** | Tests a value and sets flags accordingly
+  0023  | **STEST**| Tests a value and sets flags accordingly (signed)
+  0024  | **JZ**   | Jumps to address if zero flag is set
+  0025  | **JNZ**  | Jumps to address if zero flag is not set
+  0026  | **JEQ**  | Jumps to address if equality flag is set
+  0027  | **JNEQ** | Jumps to address if equality flag is not set
+  0028  | **JGT**  | Jumps to address if greater-than flag is set
+  0029  | **JNGT** | Jumps to address if greater-than flag is not set
+  002A  | **JLT**  | Jumps to address if less-than flag is set
+  002B  | **JNLT** | Jumps to address if less-than flag is not set
+  002C  | **JER**  | Jumps to address if error flag is set
+  002D  | **JNER** | Jumps to address if error flag is not set
