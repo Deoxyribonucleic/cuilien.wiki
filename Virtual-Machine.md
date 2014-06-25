@@ -62,7 +62,8 @@ The memory is layed out as little endian.
   0003  | **MOV**  | Moves memory from one address/register to another
   0004  | **INC**  | Increments value by 1
   0005  | **DEC**  | Decrements value by 1
-  0006  | **ADD**  | Adds operand#2 to operand#1, storing the result in operand#1
-  0007  | **SUB**  | Subtracts operand#2 from operand#1, storing the result in operand#1
-  0008  | **MUL**  | Multiplies operand#1 with operand#2, storing the result in operand#1
-  0009  | **DIV**  | Subtracts operand#2 from operand#1, storing the result in operand#1 and the remainder in register A
+  000A  | **ADD**  | Adds operand#2 to operand#1, storing the result in operand#1
+  000B  | **SUB**  | Subtracts operand#2 from operand#1, storing the result in operand#1
+  000C  | **MUL**  | Multiplies operand#1 with operand#2, storing the result in operand#1
+  000D  | **DIV**  | Subtracts operand#2 from operand#1, storing the result in operand#1 and the remainder in register A
+  00F0  | **SHOW** | Prints the value for debugging
