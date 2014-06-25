@@ -29,7 +29,7 @@ The flag field contains the following bits:
 
 Note that the size field can be interpreted as `size_in_bytes - 1`.
 
-The size of an operation is determined by the smallest of the operands; for instance, in the instruction `MOV [0x12345678], byte 0xAB` the two operands have the sizes WORD and BYTE, respectively. This means that the "operation size" is BYTE, resulting in only one byte being moved.
+The size of an operand determines how many bytes are written to and/or read from them. For instance, in the instruction `MOV byte [0x12345678], 0xDEADBEEF` the two operands have the sizes WORD and BYTE, respectively. This means that while 4 bytes are read from the source operand, only one is written to the destination. Note that if you write a short or a byte to a register, the remaining part of the register will be cleared. This is because the registers use the host's native byte order and thus little-endianness cannot be ensured, breaking portability.
 
 
 ## Registers
