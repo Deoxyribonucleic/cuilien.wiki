@@ -34,7 +34,8 @@ The size of an operation is determined by the smallest of the operands; for inst
 
 ## Registers
 
-The VM has 4 word-sized (32 bit) registers: **A**, **B**, **C** and **D**.
+The VM has 4 word-sized (32 bit) primary registers: **A**, **B**, **C** and **D**.
+It also has two special word-sized registers: **IP** (instruction pointer) and **FLAGS**.
 
 
 ## Memory
