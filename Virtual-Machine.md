@@ -60,10 +60,21 @@ The memory is layed out as little endian.
   0001  | **HALT** | Kills the process
   0002  | **INT**  | Interrupt call
   0003  | **MOV**  | Moves memory from one address/register to another
-  0004  | **INC**  | Increments value by 1
-  0005  | **DEC**  | Decrements value by 1
+  0004  | **JMP**  | Jumps to address
+  0005  | **INC**  | Increments value by 1
+  0006  | **DEC**  | Decrements value by 1
   000A  | **ADD**  | Adds operand#2 to operand#1, storing the result in operand#1
   000B  | **SUB**  | Subtracts operand#2 from operand#1, storing the result in operand#1
   000C  | **MUL**  | Multiplies operand#1 with operand#2, storing the result in operand#1
   000D  | **DIV**  | Subtracts operand#2 from operand#1, storing the result in operand#1 and the remainder in register A
-  00F0  | **SHOW** | Prints the value for debugging
+  0010  | **SHOW** | Prints the value for debugging
+  0020  | **CMP**  | Compares two values and sets flags accordingly
+  0021  | **TEST** | Tests a value and sets flags accordingly
+  0022  | **JZ**   | Jumps to address if zero flag is set
+  0023  | **JNZ**  | Jumps to address if zero flag is not set
+  0024  | **JEQ**  | Jumps to address if equality flag is set
+  0025  | **JNEQ** | Jumps to address if equality flag is not set
+  0026  | **JGT**  | Jumps to address if greater-than flag is set
+  0027  | **JNGT** | Jumps to address if greater-than flag is not set
+  0028  | **JLT**  | Jumps to address if less-than flag is set
+  0029  | **JNLT** | Jumps to address if less-than flag is not set
