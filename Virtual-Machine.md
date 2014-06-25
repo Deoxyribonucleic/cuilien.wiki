@@ -62,8 +62,9 @@ The memory is layed out as little endian.
   0002  | **INT**  | Interrupt call
   0003  | **MOV**  | Moves memory from one address/register to another
   0004  | **JMP**  | Jumps to address
-  0005  | **INC**  | Increments value by 1
-  0006  | **DEC**  | Decrements value by 1
+  0005  | **ERR**  | Populates the operand with the most recent error code
+  0006  | **INC**  | Increments value by 1
+  0007  | **DEC**  | Decrements value by 1
   000A  | **ADD**  | Adds operand#2 to operand#1, storing the result in operand#1
   000B  | **SUB**  | Subtracts operand#2 from operand#1, storing the result in operand#1
   000C  | **MUL**  | Multiplies operand#1 with operand#2, storing the result in operand#1
@@ -79,3 +80,5 @@ The memory is layed out as little endian.
   0027  | **JNGT** | Jumps to address if greater-than flag is not set
   0028  | **JLT**  | Jumps to address if less-than flag is set
   0029  | **JNLT** | Jumps to address if less-than flag is not set
+  002A  | **JER**  | Jumps to address if error flag is set
+  002B  | **JNER** | Jumps to address if error flag is not set
