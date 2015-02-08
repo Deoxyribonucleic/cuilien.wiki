@@ -42,7 +42,7 @@ It also has two special word-sized registers: **IP** (instruction pointer) and *
 
 Every memory object consists of 2³² bytes of potential virtual memory. However, no memory is actually allocated on the host machine until its page is accessed. A page is a continuous block of 1024 bytes, with which is associated 3 permission bits: **read**, **write**, and **execute**. The execution bit requires the read bit to be effective.
 
-When a process accesses (reads or writes) a memory address, the memory unit translates the virtual address to a "physical" one (of course, the "physical" address is also virtual on the host machine, in most cases) by calculating the page ID (`floor(addr / page_size)`) and then finding the page information about that page in the page table. The page table contains entries for all the mapped pages - that is permission bits and physical address.
+When a process accesses (reads or writes) a memory address, the memory unit translates the virtual address to a "physical" one (of course, the "physical" address is also virtual on the host machine, in most cases) by calculating the page ID (`(addr & ~(page-size - 1)) >> log2(page_size)`) and then finding the page information about that page in the page table. The page table contains entries for all the mapped pages - that is permission bits and physical address.
 
 If the addressed page is already mapped, the memory unit proceeds by validating permissions by comparing the page's permission bits to the permissions required by the operation (reading, writing, or reading+executing).
 
