@@ -35,7 +35,7 @@ The size of an operand determines how many bytes are written to and/or read from
 ## Registers
 
 The VM has 4 word-sized (32 bit) primary registers: **A**, **B**, **C** and **D**.
-It also has two special word-sized registers: **IP** (instruction pointer) and **FLAGS**.
+It also has three special word-sized registers: **IP** (instruction pointer), **SP** (stack pointer) and **FLAGS**.
 
 
 ## Memory
