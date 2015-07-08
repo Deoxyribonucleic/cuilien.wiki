@@ -50,7 +50,7 @@ If the addressed page is *not* mapped, the the memory unit's pagefault routine i
 
 This address translation currently has to be done for each byte accessed, in order to allow reading values across page boundaries. Caching and the use of a hash table as page table could help to mitigate the performance hit caused by this, but neither are currently in use.
 
-The memory is layed out as little endian.
+The memory is laid out as little endian.
 
 
 ## Instructions
